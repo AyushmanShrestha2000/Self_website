@@ -1,0 +1,47 @@
+AYUSHMAN SHRESTHA
+New York, NY, 11377
+ayushmanshr7@gmail.com | (347) 264-8435 | https://www.linkedin.com/in/ayushman-shrestha/ | https://github.com/AyushmanShrestha2000
+
+EDUCATION
+Baruch College, CUNY | New York, NY
+Jan 2025 - August 2026
+MS in Business Analytics (Major: Data Analytics)
+
+Islington College, London Metropolitan University | Nepal
+Sept 2018 - May 2022
+Bachelor’s in Business Administration (Major: Marketing)
+
+WORK EXPERIENCE
+Product & Technology Intern | BiteBox, Inc. | New York, NY (Remote)
+February 2026 – May 2026
+- Improved feature adoption by 20% by leading requirements gathering sessions with 10+ restaurant partners, designing A/B testing protocols for Bix's AI platform, and converting findings into a prioritized product backlog.
+- Accelerated sprint velocity by 15% within an Agile/Scrum framework by maintaining KPI dashboards and producing sprint documentation that kept cross-functional teams aligned on priorities and release readiness.
+
+Junior Data Analyst | Ultrabyte International Pvt. Ltd. | Kathmandu, Nepal
+June 2024 – Nov 2024
+- Cut manual reporting time by 40% and SQL query execution time by 35% by building 5 ETL pipelines in Python (Pandas, NumPy) and optimizing MySQL schemas with 12 query rewrites enabling full analyst self-service reporting.
+- Reduced reporting lag by 2 days by documenting data requirements with business stakeholders, A/B testing reporting formats to surface the clearest insights and delivering data storytelling presentations that translated complex pipeline outputs into decisions for non-technical audiences.
+
+Accounts Officer | Nageshwor Saving & Credit Pvt. Ltd. | Kathmandu, Nepal
+March 2022 – May 2024
+- Cut month-end close time by 3 days by building Power BI and eliminated manual Excel reconciliations across 6 report types.
+- Achieved 100% audit compliance across 2 regulatory reviews by implementing data governance policies and validation workflows for a 500+ member account portfolio.
+- Improved financial reporting accuracy by 25% by standardizing reconciliation processes and delivering clear financial summaries that supported decision-making for senior management.
+
+TECHNICAL PROJECTS
+NYC Housing Price Prediction | Python, Streamlit, Machine Learning
+- Regression model achieving 85% R² on 10K+ NYC property records; deployed live on Streamlit for stakeholder demos.
+
+Used Car Price Prediction | Python, Streamlit, Machine Learning
+- Gradient boosting model on 50K+ listings; 18% MAE improvement over baseline. Deployed as an interactive pricing tool.
+
+AI-Powered Workout Builder | Python, OpenAI API
+- Prompt-engineered a Python app generating personalized workout plans across 6 fitness goals; average setup time under 60 seconds.
+
+TECHNICAL SKILLS
+- Languages & querying: Python (Pandas, NumPy, Scikit-learn), SQL (MySQL, Query Optimization)
+- BI & visualization: Power BI, Tableau, Excel (advanced), Streamlit
+- ML & analytics: Regression, classification, NLP, A/B testing, KPI/OKR tracking
+- AI & APIs: OpenAI API, prompt engineering
+- Cloud platforms: Google BigQuery, AWS S3 (free tier)
+- Other tools: Salesforce (basic), SPSS, Git

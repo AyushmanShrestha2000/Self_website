@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayushman Shrestha - MS Business Analytics student at Baruch College. Specializing in Data Analytics, Product Strategy, Machine Learning, SQL optimization, and Power BI dashboards.">
+    <title>Ayushman Shrestha | Data Analytics & Product Strategy Portfolio</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP for Smooth Interactive Transitions & Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="scroll-progress" id="scrollProgress"></div>
+        <nav class="nav container">
+            <a href="#" class="nav__logo">AYUSHMAN</a>
+            <div class="nav__menu" id="navMenu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#experience" class="nav__link">Experience</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <i class="uil uil-times nav__close" id="navClose"></i>
+            </div>
+
+            <div class="nav__btns">
+                <div class="nav__toggle" id="navToggle">
+                    <i class="uil uil-bars"></i>
+                </div>
+                <button class="theme__toggle" id="themeToggle" title="Toggle theme">
+                    <i class="uil uil-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- ========== HOME ========== -->
+        <section class="home section" id="home">
+            <div class="home__canvas-container">
+                <canvas id="heroCanvas"></canvas>
+            </div>
+            <div class="home__container container grid">
+                <div class="home__content">
+
+                    <div class="home__data">
+                        <img src="assets/img/134639.jpg" alt="Profile" class="about__img">
+                        <h1 class="home__title">Hi, I'm Ayushman</h1>
+                        <h3 class="home__subtitle">Data Analytics & Product Strategy</h3>
+                        <p class="home__description">
+                            Transforming raw data into actionable insights. Passionate about building data-driven products and solving complex business problems with analytics, machine learning, and strategic thinking.
+                        </p>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section class="about section" id="about">
+            <h2 class="section__title">About Me</h2>
+            <span class="section__subtitle">My Introduction</span>
+
+            <div class="about__container container grid">
+
+                <div class="about__data">
+                    <p class="about__description">
+                        I'm a Master's student in Business Analytics at Baruch College, specializing in Data Analytics. With experience in building ETL pipelines, creating Power BI dashboards, and leveraging machine learning for business solutions, I combine technical excellence with strategic product thinking.
+                    </p>
+
+                    <div class="about__info">
+                        <div>
+                            <span class="about__info-title">3+</span>
+                            <span class="about__info-name">Years <br> Experience</span>
+                        </div>
+                        <div>
+                            <span class="about__info-title">10+</span>
+                            <span class="about__info-name">Projects <br> Completed</span>
+                        </div>
+                        <div>
+                            <span class="about__info-title">5+</span>
+                            <span class="about__info-name">Companies <br> Worked</span>
+                        </div>
+                    </div>
+
+                    <div class="about__buttons">
+                        <a download="AYUSHMAN_SHRESTHA_RESUME.pdf" href="assets/pdf/AYUSHMAN_SHRESTHA_RESUME.pdf" class="button button--flex">
+                            Download CV <i class="uil uil-download-alt button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills</h2>
+            <span class="section__subtitle">My Technical Level</span>
+
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">
+                        <i class="uil uil-brackets-curly"></i>Programming
+                    </h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Python</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">SQL</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">HTML/CSS/JavaScript</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">
+                        <i class="uil uil-chart-line"></i>Data & Analytics
+                    </h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Power BI</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Google BigQuery</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Machine Learning</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">
+                        <i class="uil uil-briefcase"></i>Business Tools
+                    </h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Tableau</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Excel</h3>
+                                    <span class="skills__level">Expert</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="uil uil-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Salesforce</h3>
+                                    <span class="skills__level">Basic</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <section class="experience section" id="experience">
+            <h2 class="section__title">Experience</h2>
+            <span class="section__subtitle">My Professional Journey</span>
+
+            <div class="experience__container container">
+                <div class="experience__tabs">
+                    <div class="experience__button" data-target="#exp1">
+                        <i class="uil uil-briefcase-alt experience__icon"></i>
+                        BiteBox
+                        <span class="experience__dot"></span>
+                    </div>
+                    <div class="experience__button" data-target="#exp2">
+                        <i class="uil uil-briefcase-alt experience__icon"></i>
+                        Ultrabyte
+                        <span class="experience__dot"></span>
+                    </div>
+                    <div class="experience__button" data-target="#exp3">
+                        <i class="uil uil-briefcase-alt experience__icon"></i>
+                        Nageshwor
+                        <span class="experience__dot"></span>
+                    </div>
+                </div>
+
+                <div class="experience__content">
+                    <div class="experience__item active-tab" id="exp1">
+                        <h3 class="experience__title">Product & Technology Intern</h3>
+                        <span class="experience__subtitle">BiteBox, Inc. | New York, NY (Remote)</span>
+                        <span class="experience__date">February 2026 – May 2026</span>
+                        <ul class="experience__list">
+                            <li class="experience__bullet">Improved feature adoption by 20% by leading requirements gathering sessions with 10+ restaurant partners, designing A/B testing protocols for Bix's AI platform, and converting findings into a prioritized product backlog.</li>
+                            <li class="experience__bullet">Accelerated sprint velocity by 15% within an Agile/Scrum framework by maintaining KPI dashboards and producing sprint documentation that kept cross-functional teams aligned on priorities and release readiness.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience__item" id="exp2">
+                        <h3 class="experience__title">Junior Data Analyst</h3>
+                        <span class="experience__subtitle">Ultrabyte International Pvt. Ltd. | Kathmandu, Nepal</span>
+                        <span class="experience__date">June 2024 – Nov 2024</span>
+                        <ul class="experience__list">
+                            <li class="experience__bullet">Cut manual reporting time by 40% and SQL query execution time by 35% by building 5 ETL pipelines in Python (Pandas, NumPy) and optimizing MySQL schemas with 12 query rewrites enabling full analyst self-service reporting.</li>
+                            <li class="experience__bullet">Reduced reporting lag by 2 days by documenting data requirements with business stakeholders, A/B testing reporting formats to surface the clearest insights and delivering data storytelling presentations that translated complex pipeline outputs into decisions for non-technical audiences.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience__item" id="exp3">
+                        <h3 class="experience__title">Accounts Officer</h3>
+                        <span class="experience__subtitle">Nageshwor Saving & Credit Pvt. Ltd. | Kathmandu, Nepal</span>
+                        <span class="experience__date">March 2022 – May 2024</span>
+                        <ul class="experience__list">
+                            <li class="experience__bullet">Cut month-end close time by 3 days by building Power BI dashboards and eliminating manual Excel reconciliations across 6 report types.</li>
+                            <li class="experience__bullet">Achieved 100% audit compliance across 2 regulatory reviews by implementing data governance policies and validation workflows for a 500+ member account portfolio.</li>
+                            <li class="experience__bullet">Improved financial reporting accuracy by 25% by standardizing reconciliation processes and delivering clear financial summaries that supported decision-making for senior management.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ========== PROJECTS ========== -->
+        <section class="portfolio section" id="projects">
+            <h2 class="section__title">Projects</h2>
+            <span class="section__subtitle">My Recent Work</span>
+
+
+
+            <div class="portfolio__grid container" id="projectsGrid">
+                <div class="portfolio__card glass-card" data-category="ml">
+                    <div class="portfolio__img-wrapper">
+                        <!-- Custom SVG Mockup for Housing Price -->
+                        <svg viewBox="0 0 100 100">
+                            <path d="M10,80 L30,60 L50,55 L70,30 L90,15" stroke="var(--first-color)" stroke-width="4" fill="none"/>
+                            <circle cx="30" cy="60" r="4" fill="var(--second-color)"/>
+                            <circle cx="50" cy="55" r="4" fill="var(--second-color)"/>
+                            <circle cx="70" cy="30" r="4" fill="var(--second-color)"/>
+                            <line x1="10" y1="80" x2="90" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                            <line x1="10" y1="10" x2="10" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="portfolio__description">
+                        <h3 class="portfolio__title" style="margin: 1rem 0 0.5rem 0;">NYC Housing Price Prediction</h3>
+                        <div class="portfolio__tags">
+                            <span class="portfolio__tag">Python</span>
+                            <span class="portfolio__tag">Streamlit</span>
+                            <span class="portfolio__tag">ML Regression</span>
+                        </div>
+                        <p style="margin-bottom: 1rem;">Regression model achieving 85% R² on 10K+ NYC property records; deployed live on Streamlit for stakeholder demos.</p>
+
+                    </div>
+                </div>
+
+                <div class="portfolio__card glass-card" data-category="ml">
+                    <div class="portfolio__img-wrapper">
+                        <!-- Custom SVG Mockup for Used Car Prediction -->
+                        <svg viewBox="0 0 100 100">
+                            <rect x="20" y="30" width="60" height="40" rx="5" fill="none" stroke="var(--first-color)" stroke-width="4"/>
+                            <circle cx="35" cy="70" r="10" fill="none" stroke="var(--second-color)" stroke-width="3"/>
+                            <circle cx="65" cy="70" r="10" fill="none" stroke="var(--second-color)" stroke-width="3"/>
+                            <path d="M30,30 L40,15 L60,15 L70,30 Z" fill="none" stroke="var(--first-color)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="portfolio__description">
+                        <h3 class="portfolio__title" style="margin: 1rem 0 0.5rem 0;">Used Car Price Prediction</h3>
+                        <div class="portfolio__tags">
+                            <span class="portfolio__tag">Python</span>
+                            <span class="portfolio__tag">Gradient Boosting</span>
+                            <span class="portfolio__tag">Machine Learning</span>
+                        </div>
+                        <p style="margin-bottom: 1rem;">Gradient boosting model on 50K+ listings; 18% MAE improvement over baseline. Deployed as an interactive pricing tool.</p>
+
+                    </div>
+                </div>
+
+                <div class="portfolio__card glass-card" data-category="web">
+                    <div class="portfolio__img-wrapper">
+                        <!-- Custom SVG Mockup for Workout Builder -->
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="8" fill="none" stroke="var(--first-color)" stroke-width="3"/>
+                            <line x1="50" y1="43" x2="50" y2="70" stroke="var(--first-color)" stroke-width="4"/>
+                            <line x1="30" y1="50" x2="70" y2="50" stroke="var(--second-color)" stroke-width="4"/>
+                            <line x1="50" y1="70" x2="35" y2="90" stroke="var(--first-color)" stroke-width="3"/>
+                            <line x1="50" y1="70" x2="65" y2="90" stroke="var(--first-color)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="portfolio__description">
+                        <h3 class="portfolio__title" style="margin: 1rem 0 0.5rem 0;">AI-Powered Workout Builder</h3>
+                        <div class="portfolio__tags">
+                            <span class="portfolio__tag">Python</span>
+                            <span class="portfolio__tag">OpenAI API</span>
+                            <span class="portfolio__tag">Prompt Eng.</span>
+                        </div>
+                        <p style="margin-bottom: 1rem;">Prompt-engineered a Python app generating personalized workout plans across 6 fitness goals; average setup time under 60 seconds.</p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ========== CONTACT ========== -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Get In Touch</h2>
+            <span class="section__subtitle">Contact Me</span>
+
+            <div class="contact__container container grid">
+                <div>
+                    <div class="contact__content">
+                        <h3 class="contact__title">Talk to me</h3>
+
+                        <div class="contact__info">
+                            <div class="contact__card">
+                                <i class="bx bx-mail-send contact__card-icon"></i>
+                                <h3 class="contact__card-title">Email</h3>
+                                <span class="contact__card-data">ayushmanshr7@gmail.com</span>
+                                <a href="mailto:ayushmanshr7@gmail.com" class="contact__button">Write me <i class="uil uil-arrow-right contact__button-icon"></i></a>
+                            </div>
+
+                            <div class="contact__card">
+                                <i class="bx bxl-whatsapp contact__card-icon"></i>
+                                <h3 class="contact__card-title">WhatsApp</h3>
+                                <span class="contact__card-data">(347) 264-8435</span>
+                                <a href="https://wa.me/13472648435" class="contact__button">Write me <i class="uil uil-arrow-right contact__button-icon"></i></a>
+                            </div>
+
+                            <div class="contact__card">
+                                <i class="bx bxl-linkedin contact__card-icon"></i>
+                                <h3 class="contact__card-title">LinkedIn</h3>
+                                <span class="contact__card-data">@ayushman-shrestha</span>
+                                <a href="https://www.linkedin.com/in/ayushman-shrestha/" class="contact__button">Connect <i class="uil uil-arrow-right contact__button-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Ayushman</h1>
+                    <span class="footer__subtitle">Data Analytics & Product Strategy</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="#about" class="footer__link">About</a>
+                    </li>
+                    <li>
+                        <a href="#projects" class="footer__link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer__link">Feedback</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://www.linkedin.com/in/ayushman-shrestha/" class="footer__social">
+                        <i class="uil uil-linkedin-alt"></i>
+                    </a>
+                    <a href="https://github.com/AyushmanShrestha2000" class="footer__social">
+                        <i class="uil uil-github-alt"></i>
+                    </a>
+                    <a href="https://twitter.com" class="footer__social">
+                        <i class="uil uil-twitter-alt"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; 2026 Ayushman Shrestha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ========== SCROLL UP ========== -->
+    <a href="#" class="scrollup" id="scrollUp">
+        <i class="uil uil-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- ========== PROJECT MODALS ========== -->
+    <div class="modal" id="projectModal">
+        <div class="modal__content glass-card">
+            <span class="modal__close" id="modalClose">&times;</span>
+            <div id="modalContentBody">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TOAST NOTIFICATION CONTAINER ========== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ========== SWIPER JS ========== -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!-- ========== MAIN JS ========== -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
